@@ -1,159 +1,203 @@
 %PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R /F3 10 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<<
+/A <<
+/S /URI /Type /Action /URI (mailto:bimdarmawa@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 232.4225 762.0098 328.4215 772.2098 ] /Subtype /Link /Type /Annot
+>>
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://bimdarmawaportfolio.pages.dev)
+>> /Border [ 0 0 0 ] /Rect [ 371.2615 762.0098 491.7235 772.2098 ] /Subtype /Link /Type /Annot
+>>
 endobj
 6 0 obj
-<< /Length 6014 >>
-stream
-BT /F2 18 Tf 0.05 0.06 0.08 rg 46 752 Td (BIM DARMAWA) Tj ET
-BT /F2 9.5 Tf 0.04 0.48 0.34 rg 46 737 Td (AI & Computer Vision Engineer | Data Science Undergraduate | Founder of Vrimae) Tj ET
-BT /F1 8.5 Tf 0.22 0.24 0.28 rg 46 724 Td (Salatiga, Central Java, Indonesia \(UTC+7\) | Email: bimdarmawa@gmail.com | WhatsApp: +62 877-6485-0479) Tj ET
-BT /F1 8.5 Tf 0.22 0.24 0.28 rg 46 713 Td (GitHub: github.com/bimbim-po | LinkedIn: linkedin.com/in/bim-darmawa | Web: vrimae.com) Tj ET
-BT /F2 10.5 Tf 0.04 0.48 0.34 rg 46 697 Td (PROFILE SUMMARY) Tj ET
-0.75 w 0.06 0.58 0.41 RG 46 693 m 566 693 l S 0 0 0 RG
-BT /F1 8.8 Tf 0.12 0.14 0.17 rg 46 680 Td (Information Technology undergraduate specializing in Data Science at Universitas Kristen Satya Wacana) Tj ET
-BT /F1 8.8 Tf 0.12 0.14 0.17 rg 46 668.5 Td (\(UKSW\), Founder of Vrimae, and Remote Data Quality Control Specialist at Nexter AI. Experienced in) Tj ET
-BT /F1 8.8 Tf 0.12 0.14 0.17 rg 46 657 Td (building end-to-end computer vision and deep learning pipelines \(PyTorch, YOLOv11, OpenVINO, ONNX) Tj ET
-BT /F1 8.8 Tf 0.12 0.14 0.17 rg 46 645.5 Td (Runtime Web\), architecting Supabase/PostgreSQL backends, and validating 3D LiDAR point-cloud datasets) Tj ET
-BT /F1 8.8 Tf 0.12 0.14 0.17 rg 46 634 Td (for autonomous driving.) Tj ET
-BT /F2 10.5 Tf 0.04 0.48 0.34 rg 46 614.5 Td (EXPERIENCE & EDUCATION) Tj ET
-0.75 w 0.06 0.58 0.41 RG 46 610.5 m 566 610.5 l S 0 0 0 RG
-BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 597.5 Td (Founder & Full-Stack / AI Systems Engineer - Vrimae) Tj ET
-BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 597.5 Td (June 2026 - Present) Tj ET
-BT /F1 8.5 Tf 0.28 0.31 0.36 rg 46 585.5 Td (Salatiga, Indonesia | vrimae.com) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 574.5 Td (- Founded software house Vrimae developing an AI-integrated ERP and Point-of-Sale \(POS\) platform for) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 563.3 Td (  SMEs.) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 552.0999999999999 Td (- Architected relational PostgreSQL schemas, Role-Based Access Control \(RBAC\), and real-time sync on) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 540.8999999999999 Td (  Supabase.) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 529.6999999999998 Td (- Integrated an AI assistant into ERP/POS workflows and managed Next.js, TypeScript, Vercel, and) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 518.4999999999998 Td (  Cloudflare Pages CI/CD.) Tj ET
-BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 503.2999999999998 Td (Data Quality Control Specialist \(3D LiDAR & CV\) - Nexter AI) Tj ET
-BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 503.2999999999998 Td (November 2026 - Present) Tj ET
-BT /F1 8.5 Tf 0.28 0.31 0.36 rg 46 491.2999999999998 Td (Nextersystem.Ai | Remote \(Contractual\)) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 480.2999999999998 Td (- Executed Data Quality Control \(QC\) on Project Cuboid across 3D LiDAR point-cloud cuboids and 2D) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 469.0999999999998 Td (  bounding boxes.) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 457.8999999999998 Td (- Conducted road boundary delineation and lane topology checks across Alchera and labelit.pro) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 446.6999999999998 Td (  annotation platforms.) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 435.49999999999983 Td (- Validated multi-frame spatial and temporal consistency for autonomous driving perception datasets.) Tj ET
-BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 420.29999999999984 Td (B.IT \(Teknik Informatika\), Specialization in Data Science - UKSW) Tj ET
-BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 420.29999999999984 Td (Expected Graduation: 2030) Tj ET
-BT /F1 8.5 Tf 0.28 0.31 0.36 rg 46 408.29999999999984 Td (Universitas Kristen Satya Wacana, Salatiga, Indonesia | GPA: 3.22 / 4.00) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 397.29999999999984 Td (- Focus areas: Machine Learning, Deep Learning, Computer Vision, Data Engineering, and Relational) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 386.09999999999985 Td (  Database Systems.) Tj ET
-BT /F2 10.5 Tf 0.04 0.48 0.34 rg 46 366.89999999999986 Td (SELECTED COMPUTER VISION, AI & DATA PROJECTS) Tj ET
-0.75 w 0.06 0.58 0.41 RG 46 362.89999999999986 m 566 362.89999999999986 l S 0 0 0 RG
-BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 349.89999999999986 Td (Traditional Market Detection \(PasarVision\) - Team Lead \(4-Person Team\)) Tj ET
-BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 349.89999999999986 Td (Nov 2026 - Dec 2026) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 337.89999999999986 Td (- Led 4-person team from video capture and Roboflow curation \(328 images, 4 batches, 5 classes:) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 326.6999999999999 Td (  seller, customer, cart, scale, vegetables\) through deployment on Cloudflare Pages) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 315.4999999999999 Td (  \(traditionalmarket.pages.dev\).) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 304.2999999999999 Td (- Built YOLOv11s + ByteTrack detection/tracking pipelines exported to Intel OpenVINO \(FP16\) and ONNX) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 293.0999999999999 Td (  Runtime Web, plus OpenPyXL reporting.) Tj ET
-BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 279.8999999999999 Td (Auto-Labeling 8-Class Planet Dataset - CV Developer) Tj ET
-BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 279.8999999999999 Td (Oct 2026 - Nov 2026) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 267.8999999999999 Td (- Engineered automated 8-class planetary labeling pipeline pairing YOLO localization with a hybrid) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 256.69999999999993 Td (  DINOv2 ensemble in PyTorch.) Tj ET
-BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 243.49999999999994 Td (Microscopic Malaria Parasite Detection & Research Paper) Tj ET
-BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 243.49999999999994 Td (Mar 2026 - Jun 2026) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 231.49999999999994 Td (- Trained custom PyTorch CNN from scratch without pretrained weights \(Mar 2026\) and authored) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 220.29999999999995 Td (  ResNet-50 academic paper \(Jun 2026\).) Tj ET
-endstream
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/bimbim-po)
+>> /Border [ 0 0 0 ] /Rect [ 70.778 749.0098 154.384 759.2098 ] /Subtype /Link /Type /Annot
+>>
 endobj
 7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.linkedin.com/in/bim-darmawa)
+>> /Border [ 0 0 0 ] /Rect [ 198.176 749.0098 308.2255 759.2098 ] /Subtype /Link /Type /Annot
+>>
 endobj
 8 0 obj
-<< /Length 6184 >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://vrimae.com)
+>> /Border [ 0 0 0 ] /Rect [ 337.3635 749.0098 381.283 759.2098 ] /Subtype /Link /Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://wa.me/6287764850479)
+>> /Border [ 0 0 0 ] /Rect [ 388.219 749.0098 427.4295 759.2098 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://vrimae.com)
+>> /Border [ 0 0 0 ] /Rect [ 119.7606 598.2898 164.1968 608.6098 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://traditionalmarket.pages.dev)
+>> /Border [ 0 0 0 ] /Rect [ 60.154 321.8398 165.7878 332.1598 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/bimbim-po/TraditionalMarketDetection)
+>> /Border [ 0 0 0 ] /Rect [ 198.141 321.8398 387.8742 332.1598 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://verify.skilljar.com/c/nwygqenszxdd)
+>> /Border [ 0 0 0 ] /Rect [ 137.9066 637.0798 194.787 647.3998 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.dicoding.com/certificates/6RPNG53K9Z2M)
+>> /Border [ 0 0 0 ] /Rect [ 174.7146 607.4798 241.6226 617.7998 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.udemy.com/certificate/UC-3f19c1be-310d-4426-9960-9e4ea343201a/)
+>> /Border [ 0 0 0 ] /Rect [ 128.8164 548.2798 305.6926 558.5998 ] /Subtype /Link /Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.nvidia.com/certificates?id=wF7qk8b4TlqCp3sq2e5QJQ)
+>> /Border [ 0 0 0 ] /Rect [ 130.2526 518.6798 238.7502 528.9998 ] /Subtype /Link /Type /Annot
+>>
+endobj
+18 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 11 0 R 12 0 R 13 0 R ] /Contents 23 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 22 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+19 0 obj
+<<
+/Annots [ 14 0 R 15 0 R 16 0 R 17 0 R ] /Contents 24 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 22 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+20 0 obj
+<<
+/PageMode /UseNone /Pages 22 0 R /Type /Catalog
+>>
+endobj
+21 0 obj
+<<
+/Author (Bim Darmawa) /CreationDate (D:20261205231229+07'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261205231229+07'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (AI, Computer Vision & Data Science Curriculum Vitae) /Title (Bim Darmawa - Curriculum Vitae) /Trapped /False
+>>
+endobj
+22 0 obj
+<<
+/Count 2 /Kids [ 18 0 R 19 0 R ] /Type /Pages
+>>
+endobj
+23 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3605
+>>
 stream
-BT /F2 11 Tf 0.04 0.48 0.34 rg 46 752 Td (BIM DARMAWA - CURRICULUM VITAE \(CONTINUED\)) Tj ET
-BT /F2 10.5 Tf 0.04 0.48 0.34 rg 46 734 Td (ADDITIONAL PROJECTS) Tj ET
-0.75 w 0.06 0.58 0.41 RG 46 730 m 566 730 l S 0 0 0 RG
-BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 717 Td (Flood Impact Mapping - Semantic Segmentation) Tj ET
-BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 717 Td (May 2026) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 705 Td (- Trained UNet++ \(ResNeSt101e\) in PyTorch on Dataset_Nexus_DolananData with Albumentations and mask) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 693.8 Td (  post-processing for mIoU optimization.) Tj ET
-BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 679.5999999999999 Td (Multivariate Time-Series Forecasting Pipeline) Tj ET
-BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 679.5999999999999 Td (May 2026) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 667.5999999999999 Td (- Combined SARIMAX with Scikit-learn Stacking Ensemble over PCA, lag, rolling, and Fourier) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 656.3999999999999 Td (  seasonality features.) Tj ET
-BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 642.1999999999998 Td (Waste Recycling Detection Exploration \(WARP Dataset\)) Tj ET
-BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 642.1999999999998 Td (November 2026) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 630.1999999999998 Td (- Explored YOLO + OpenCV pipelines for CCTV and mobile inference across PET bottles, aluminum cans,) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 618.9999999999998 Td (  cardboard, and medical waste.) Tj ET
-BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 604.7999999999997 Td (B2B Digital Sales Operational Transformation \(BAC Digital 2026\)) Tj ET
-BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 604.7999999999997 Td (July 2026) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 592.7999999999997 Td (- Prepared B2B digital sales operational transformation strategy proposal for PT Lion Solusi) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 581.5999999999997 Td (  Sejahtera.) Tj ET
-BT /F2 10.5 Tf 0.04 0.48 0.34 rg 46 562.4 Td (CERTIFICATIONS) Tj ET
-0.75 w 0.06 0.58 0.41 RG 46 558.4 m 566 558.4 l S 0 0 0 RG
-BT /F2 9.2 Tf 0.06 0.07 0.09 rg 46 545.4 Td (Certificate of Completion: Agentic for Trading) Tj ET
-BT /F1 8.4 Tf 0.32 0.35 0.39 rg 412 545.4 Td (Nov 2026) Tj ET
-BT /F1 8.3 Tf 0.28 0.31 0.36 rg 46 534.9 Td (Binance) Tj ET
-BT /F2 9.2 Tf 0.06 0.07 0.09 rg 46 520.9 Td (Certificate of Completion: Claude 101) Tj ET
-BT /F1 8.4 Tf 0.32 0.35 0.39 rg 412 520.9 Td (Nov 2026) Tj ET
-BT /F1 8.3 Tf 0.28 0.31 0.36 rg 46 510.4 Td (Anthropic | Credential ID: nwygqenszxdd | Skills: Artificial Intelligence \(AI\)) Tj ET
-BT /F2 9.2 Tf 0.06 0.07 0.09 rg 46 496.4 Td (Belajar Penerapan Data Science dengan Microsoft Fabric) Tj ET
-BT /F1 8.4 Tf 0.32 0.35 0.39 rg 412 496.4 Td (Dec 2025 - Dec 2028) Tj ET
-BT /F1 8.3 Tf 0.28 0.31 0.36 rg 46 485.9 Td (Dicoding Indonesia | Credential ID: 6RPNG53K9Z2M) Tj ET
-BT /F2 9.2 Tf 0.06 0.07 0.09 rg 46 471.9 Td (Data Storytelling) Tj ET
-BT /F1 8.4 Tf 0.32 0.35 0.39 rg 412 471.9 Td (Sep 2025) Tj ET
-BT /F1 8.3 Tf 0.28 0.31 0.36 rg 46 461.4 Td (Udemy | Credential ID: UC-3571ab1d-c26d-49c8-9f5f-1ef308d308d430ac) Tj ET
-BT /F2 9.2 Tf 0.06 0.07 0.09 rg 46 447.4 Td (Data Science Mastery 2025: Excel, Python & Tableau) Tj ET
-BT /F1 8.4 Tf 0.32 0.35 0.39 rg 412 447.4 Td (Aug 2025) Tj ET
-BT /F1 8.3 Tf 0.28 0.31 0.36 rg 46 436.9 Td (Udemy | Credential ID: UC-3f19c1be-310d-4426-9960-9e4ea343201a | Tableau, Excel, Python) Tj ET
-BT /F2 9.2 Tf 0.06 0.07 0.09 rg 46 422.9 Td (Fundamentals of Deep Learning) Tj ET
-BT /F1 8.4 Tf 0.32 0.35 0.39 rg 412 422.9 Td (Jul 2025) Tj ET
-BT /F1 8.3 Tf 0.28 0.31 0.36 rg 46 412.4 Td (NVIDIA | Credential ID: 1tO0Ys3ITkGJkXM3sgBKrQ | Deep Learning, GPU Training) Tj ET
-BT /F2 10.5 Tf 0.04 0.48 0.34 rg 46 390.40 Td (LEADERSHIP & ENTREPRENEURSHIP) Tj ET
-0.75 w 0.06 0.58 0.41 RG 46 386.40 m 566 386.40 l S 0 0 0 RG
-BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 373.40 Td (Coordinator - Forum OSIS Jawa Tengah) Tj ET
-BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 373.40 Td (Student Leadership) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 361.40 Td (- Coordinated regional student leadership programs, cross-school initiatives, and organizational) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 350.20 Td (  operations across Central Java.) Tj ET
-BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 336 Td (Founder / Product R&D - Specialty Matcha Beverage Venture \(UMKM\)) Tj ET
-BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 336 Td (Entrepreneurship) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 324 Td (- Managed product R&D, HPP financial modeling, pre-order batch testing across matcha powder grades,) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 312.80 Td (  and micro-business bookkeeping.) Tj ET
-BT /F2 10.5 Tf 0.04 0.48 0.34 rg 46 293.60 Td (CORE TECHNICAL STACK) Tj ET
-0.75 w 0.06 0.58 0.41 RG 46 289.60 m 566 289.60 l S 0 0 0 RG
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 276.60 Td (- Languages: Python, SQL, TypeScript, JavaScript) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 265.40 Td (- ML & Computer Vision: PyTorch, Ultralytics YOLO \(YOLOv11n, YOLOv11s\), OpenCV, Albumentations,) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 254.20 Td (  ByteTrack, Scikit-learn, Intel OpenVINO \(FP16\), ONNX Runtime Web, UNet++, ResNet-50, SARIMAX,) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 243 Td (  DINOv2) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 231.80 Td (- Data & Analytics: Pandas, NumPy, ydata-profiling, OpenPyXL, Feature Engineering \(PCA, Lag,) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 220.60 Td (  Rolling, Fourier\), Evaluation Optimization \(mAP, mIoU, Recall\), MLOps Model Monitoring) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 209.40 Td (- Backend & Cloud: Supabase \(PostgreSQL, RBAC, Real-Time Sync\), Next.js, Git/GitHub, Vercel,) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 198.20 Td (  Cloudflare Pages, Roboflow, Google Colab, VS Code) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 187 Td (- Data Annotation & QA: 3D LiDAR Point-Cloud Cuboids, 2D Bounding Boxes, Lane Topology & Road) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 175.80 Td (  Boundary Verification \(Alchera, labelit.pro\)) Tj ET
-BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 164.60 Td (- Spoken Languages: Indonesian \(Native\), English \(Professional Working Proficiency\)) Tj ET
-endstream
+Gb!;fCNJLT')fPZU-GL,]-&>LGjM>d0i$@<Rl/j1WH)!R&-GUf1l>muQW/G3m2eCj)m%O9Z0Tt)N6l78Vs!^:dk0<Na$7$.h[9G0Vf6fnKC-Hr!Huq,_Xn0>ds&RAZa5dRY18,IVe`^+h$uW$\*E*V]R5K1gVngTQj,O<"*WF>Bf`.e5Hg`#4rhC-mrm4XdX)MRhdH:&>2h@;H+H]([@C]okHio<3[:cT9c(ogJP'hd5<rQ[;5/=EpHf0(_B<*@OQ6#+E5=A`M'mQ3EOZD>4C6$DShSFZk+tc8)itH;O%$j/M4q'JSj/5PC?L?*d!9BiK_\<"-*'A)LH9$2Ht"&-)MW;NE[;Pb<:6X^&+,/HB\=M9_Z'n]T#s_0Eu##IOo9JqhclZ\dQ9F//7ZAT^6$Z28,4_e@S<l*3T$';YhB$T%K7dJ:WY/s@O^q!R?==YBFt0F7C'/n8q^tD+,9T!hcu)d$l:'M;9SZ04S+7CF)T9**I&b+n7BSGl:"S'/fOuNNne_-]5W=<g$je"5%WrmrUF0,4p9ft/Z[`O>Bo,EjQJWA$B:5<EH#/(5]nT:8&sn^!#jbO>RmqA0Y&-^HFLYRC^T4+l/mn,*V]HuDRjnjlb72ES&N&Mh99KK+dHKGOEbZ3U2\8g<@E:+gd6#mGUh^E@(uD'KM)m8@>lt$@4F/t<^JSG5K?*)*l<Tp/V>_#A"eaDT-mtehH0Fq3-S.ENT;RnE"9?>OLUrdi,aKCl7J/&L7cDtB3$ETCL6UN6m01:"bU_*O,Yl8Z>Ps6Inl=#E*h#!L-NJs$"oG7%]qVO]Du9Wk:@,-Th%QkiQW)U4l/qFm&d;WbK\S^`jVpe'CkR@G^Y4:Y-5UWD%^RqE5FYQNo=B>\Yj/98J89G;uCG_Q!VIXo(`W)bZgi&b&"LgH\7fV1\4H'!b2[2(a:Cq?1WH3TV:QY`O,b0.U\+!TaYJ+?lk485%Hqi=57bE$]=O59nO^\;^u*S%h:/(.Mb5cL\'\8mjXO?N"-[6iGkes+sNXi-\N^og<O.^Is>nF%.ok7[;>Rc7qKN$#LIorm:^8(FZd/S%^,[29H8\C]7+ZZ]X]Y!ZaCUkIkS=s*NO=I'MM!!VpY,f+4Iu7)t%;WG'41tEOamg6@OI.`:n$\NL58Q3mu+c,:cU&D#*!KmIEZt[N+"prLtd7j:GjIU7F#lZ*Ak*_eq>Ob]F>[:J&W)0fUag]*75^.nl!!ijFETKdiXTq:-e'Ni+K3#EufhWL"N:<9mM,hW<c^O/JJ2-umuhj?Wla(DBB[o,T?Xbdu=[0\mW:@(4m&$(V$_?g[fKls_1!fBf$j^d-"qIUk0g'h1&N?G]g1&]HI4n_@moJB5\J#7i3u,G\G%<2jC@@sj;b()lIaW!mRaW()Tu`eH_=U5"]f6tJ:j]G%!fM!p8c-UsM_#-&r'h.H6f4k7_i'cdj,h]s_:@sbkg]G1qodd!t,H0lU)EfQsZEM\QZJ]r8nlPl-"Bc?-c%!AUfkcJ;3MEfN7paG1q_O$;jA6?>jkOLAefpt'Ddr5O*K,\2j@BsF;-46*,!tf!uO>FhlhDWIr!@I%W5"A2pq@3B_h*ueO`?N`15b3.cC;h[XF$uOjqQNc;C#L:U$U9VB[R,Igf"WVU<W0;%CEb^e?^#QSoYs7p8Bb2Kgg_TIl7Fgu%S/f76d\q14M:^G(`A%&j#1'Y,@AV'%q]LoBi[EBi+5r,G2*bamMS1Vd;mO^\N"i4(`tM/UJ"td">/<8pB:C[cnt`qQt`&tRDCiM,nr%'!Urq]N.caEJ0'uj+oaelR7Vtgji%k3jeu;Qb`FZ_S-t\rb7cn^j>T>d//H)Y6rO^?9t1(5?GZTdPE]o1S#9IunJ2cO$0.6sBmZ4k3+s2+,m.&L[oU%XH9PZU//pOc-aa].'!F[%djaiu<0hp#=T6"!/+->MNiiX#?]3V^As>(qg];"0g)Pi/QL/qUa\\DRa4m0sl4=PS7V;8&VD$\NUKPOqo:$60h;=mI;rQQWI@B\::-=e_CH0;3R.>AJekhTkCIW"qVopWP4tREW@8[j8_M7BU(B7-9`9P%mBfR%a;Gh*]r*rpLU.l_d,<H&\*fMbG7>04]K_1UEZ)g,Yk<50<0*@usFY3@4p]6)e6@+H(9`@_6KFpS*L1G7g<RFoY@WB)*q4uu9<MTl-B3P9NlAc(1jN=NpP!E`'lo4Q,0G?p,+!BE-H*0+5/U.tU"Y>OY6,I^Lr*\P+S+Ami5\Z]k#S8_$MR5qT.,\R*7)2Ns.Sh%DG-c/+o:)n(WaGOfC@TF(C=&R_/td\M)W+6o[r=R%?o;6oe(24r9m\S.^%m>6-7*7^]3(C!,8GO"iTrE=?@`<Ya=&6bl%m;oXqC*!m=W',V%uu\:2uj5`@5F#7Dg*`2eunc>gmS#_7qB3.<?KM`'&g!_*)kI/)9k(^W_B@jN[CtISP1IIYCagpP&:cOb*&_PJ/t5MJmbc?g:L\m@?^m(r]XjN'O;q6s9Fg`S)%>6*h?'8C.L#74\Osfct=OS7AtH,+Tk&)Hr@]8];U*bEuihCH.ki9MsP#+NIKU#rAGUH/V704<H(=NqBE_n+4%mP\J4o=pFa2XqG5uV`a,5.a$3d8(.(@6JQ<,MNd-/7:5-!D1M9^$/o17#H$'&+X<o8Gs`[G-c4J\moI7038\J2E:MMhWsg4c<2Q`-)o):i]netX@aRk<[9p:hdI3E3]9W%kT!j0M-ts>pGaS\B?quIu+)eo#iD[tXC>gW&H<Ps4[j<);]1'(i^Y*F+mV=Rb&%>NM13+F!euA<K@AX&o*10@PPjt?ZiO_XM>!2fYp^V_'BdBOe)_BQ`FI/3KNpcV\^<Cb\j6X>O[1So:UpQu)"&u11@[ft<oK:Z9IXW\*N);tKdME,fi(Iu9bu6J$/(;7g$cM_X5tReqJ?b0PIFlb9hg^kVe8AI_P7XkJp[\54ZuSWf$;aMf.&]V6Wail,Wa^_JS+!3<+/j[XWi\"TXVA2=GGb=&\pA5C@fG(KmAD6-?I[]ret1K#)mr5A#XE-Y:muqD7F8f`:6V4=@S0N&LGI6g`E[&:4E@]3BmS*iq]b'(`;WA,*8hE7F'WkQcZO;[gF,549('ODG>pK_WQ$@mgTLFbqXW($EXou0@`W"'//q9(TC=l"!Q0$>iJ/_Uj@g!/Xb25k'nG&<>Nh8?J_]W9<Y')7J@/f-ImNk0@(ep,IJ@2VE$E(Eg900MYp[Bi^G=#3goo?->G?S[O@[,;1e"%qe=JltMIXK^3*GZVR6J5dmnbL!Y!oUkf+`==e2.Mend]2`MBX;21>lVfC7PKF]t="h#-S$^&bX4'7(LCH;cH2n$,)^-E/C:S0kF[2O7NL>_R?D1[8?`"!3I9.I+iJO%9h4]"2]3/],coX?h7N_*aB(Y1V^m/k*7[3HB@<3\NrD!pNnU76OB#,QDi8lKUS9U=@E7q"ES[\s/Q](hoH*mn5U`:GNAoMq,/PaZ8%X\9]`T432;Y5X=1m>eBL/OH2fFRg>AWB5a[h+Fj"Js*roHR70lH!TO'kfj:;!@L8I5m5E\us=LMp\<6dp_GVd+2P_mm8NeNhp8UrQr+1t#!S&IgEdrsRGRAfhq4)tAI_-Z*VrrC,d71f~>endstream
+endobj
+24 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2905
+>>
+stream
+Gb!#]=``:h(4OT53):tY!JT*ZaI<`#_#]K\3124%)QCQ1-+0Jd%_(T@cfl3QEQsY<@c*En=K&^XhtbQ4!_rS9o$`Ks3\J(W+@&nFQU#X]#Bp/2pXQ`SA2@/".jhVS?"rS@$eO<5;\#Y)=528"\QXEe<r>-anMmHsD/^`T6A;kBQ$Xp"QeH)@jU<K[>C0ciYFs'Zk2cW)U%^\VGtR2i]_:$MN1imcR^%8>#3Mr>!f'9;Og>a>JkXDRZ?mAXKV`V&r<hu-KT+OX;nZ[6;-Sd#>$OcV8oY/>8ujGE@4LZAV;`KHLY@RAZY4pQX%h."T%VbcZ]j>DM'N.>ZWTT+,(g*<:rjD.9>H<L1_nIP;J`1ag75NRnmFTCcs91b,I6(&KY@SVq=*jR_%jV:X+\I;%4"6V:_bO6,u;?sg`)ok%hW.O+bLnDZBW<L"6u^Fb@'+H@DVOtA6Bpd=@>G[7,ZH0^Nqa0(E>[)@Z)g)[>=X07mhM4\lVWT90d#!`RmHJFAT:Xm3UH>;*3,6<^Dbo:FTUQJ6$\)hmb,l)F9:iV!Zg[DS"cIQFNJ0'*)ZQj0Efn59!r]"OGRVFM06BofcBV_e5@:RMDXmR&^*3U2%_nC)?]JjJbE%hnYXOoQ^W=Hlr:q^ZTF@L*Yjea6Ac4@i#>YFNQu#!DM0JHA`htb/(inlPqcRH\]_,5nc+g*2I23B]^'jKM:2M:*Nb\H5!c;d<BE9Il3[d(;t%TMV6jXV-!pai.T:uWKRjr@egRd5tn+(kgTarn%l,0ke5\'BMf74o3dFC!2BO$8s^SSTtpD1Y?7;"Sl?/fQB1"`-k89]MYRX7@^ZuV1DKKIqfYjX4`)RDBdgter2OF4O&D?C$<"n(=so+TqURIfem"%*LZlecC#Lj1Pl1?Wd>SF?%r#RTL5KRa4d[8Q\*-DFO8f@g]oh5"qMB[q4\0!rn\]\GNQ'RXhu,=[eSs[C/dT?'\Qg=,=2[*,_dFdCke(O%kASZ0S$\F29Bs.,6MctAZXbf%`e;>enUd_V8=B#5.ss8a6it/j3F'p")L0Rt!#9pWTpZi(FI=Kn@#.?g_WI>qj29a71PBG1'g)9,$.02E/pn9]eE7[n"+#nDk%$UN?tc1ds&"QL<Gbj(6=*R?V.+M;XsGNhfu"__[aF*!,uTYJG.\bXXZ$>le7!_!+Wif;=gWXXWgV>_N#&)pi\s!MoG`,2ZPr5-Z"su[e=)],CJB,FjeZXFFi=7YR/RSpD$s`?I2*Aq%<Ergku?ei`d=eZ4;QLV]Z0:eL=bA37EB04641/Ze^#`_"!%,^_`X[OdM@P*Q_a#2"`%eIM/(UAZdEZ[bsn2eN,#r$2@4fk^c1K-.rK89i%r#BXd;b_/rJ;Z&`0+6R>BO%L'BSE1l\-V``lP@O@m'gc[b<E)$43a1ObnqURQ_AD]`K)_aWnGS[Hi#n=,VTff,06f9b)b'Y]?)*BoEp+pe]Ri[9H3gIB.F*D6+98U`PeJ!>E/Zb*omoOEB07b\lmPMUQ4)tdh6e[_H;')HMq"SA"RW%V:W4.N2c:+=2WZ:M^fBbA23Zp07;qEVk3BufVIQ--\8BTH<91bSuQ"9En9B"((3U[d3Zdlc2UXTIM*<m<]gZ#EIkWiV>hc*bFE[7#;Q8nfQ^256_laLka&6U7B@h;lDcD!T#'n._)#i3."*]rSfPD'R-<NDgh-V"aLTjfBE4dQ1DhlT.%(3BpFN^#8**=UOV*S8uC6EgW*Ji-"jn>Old&0Tj-5CQ,U1G>"XImLb'dK,_IKOc![u2Z,BoREkhAqb]e_,o_a8&8mf0R%kJp"Kfs1_bX0I;Z(#(nSm6FW/ki-]oW&P`e^3>(jH>Z3Yn/e/qV[[cM^GDCj^p2j*3\9"%ucF$ca<.?aM?273`QWj?.0t+VY&>bAr`;Dtk38>"eXCR"Ck&OkRF=Uhk%.d,%l@Rr\t_n*Vk:i#_(VN6iP];JMTJ[sk.eF>`<6gN,Q=qMm^hWG=Sf:5blML1:+QIZS0M&(aA#o,*Ms_*^*p;1FfSgC;6L1q24=Jg$+T"gTD#0D?l?<)0H119W`4Y6T2hf*RpmBoqCul%7(@1I13iZ.fTarn@$g4.Nn>E.C7RDu[j;HrZN2hJF9FTl@='4RfY^Da1F^5PKgR&=]S6rhdEok1@EZ(PPNcV6d<l#:hr2AA#NEmUQ37(Z^QP,Wk\)59ZBNoLEBjM_QsJNhau<QkYo`71;Ad"U[%pq:iB$R'7!k)FbB_@8H_eqb%s@\G0AnK0Ni;cf-VDVq5K%?=8'jHh7a]OW,%_G[6*4O)#Zt[$F#BG6Cn*obZ]I"f!gao\pUs&=*[l1TucY]++q#1FG:9QXIm+"-s9nHhT?JUiLYT\4R=l9rQ&(OZfj7eE8UgZq&#1//o)%Opm)^q;E\*CS%-B9NC^Qs")qGj;gT`Mjt<'i?(C5=sS2U1D*@%kl4^5PNG$mfT*I+%3)J.hfKlc!f%BbSh"/F4!0(P*WCL=OI%mWQ)0m2A/S9Ea]LM7Tn*ASLA^"mr"r[>+[[1WWE;1"-iZjB<]/!k5[-=1H"kickI#^D9W\\TTPI>2b_%ln83F[:(-M'u%(-H`Oo#EQG5-94&,KK7/l-`5=)6T7_Ppm;U?Pk>>5!NJCn92Ed(@7jW"'(V`o:5hj#GZ?<:qK\[hfB&dtAqZiFI>h2>2\<Nasmr/N-ph6$=aaMG=.-KeanPbgSY)Uj*cuNm.>"#eTlH$cXs,'ksXED,]h/8j[,52;2YHf"\UfIgE"*U&E[$r%i^YRIm''?oE\-^2*I>4QgJ?p.)GqG>A^F-1ZV3]4\J*'9`I7.#\,]4-:1)Q,srA-@0fHq*Id0AET8gJs^lZ#&7'[Agr0?6'nI2.-sRrM_kmU,/fZ5-HKoO!\:l"":GIPW9to>)cVqHmKX\Uofr9M#D3~>endstream
 endobj
 xref
-0 9
+0 25
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000121 00000 n 
-0000000191 00000 n 
-0000000266 00000 n 
-0000000402 00000 n 
-0000006468 00000 n 
-0000006604 00000 n 
+0000000061 00000 n 
+0000000113 00000 n 
+0000000220 00000 n 
+0000000332 00000 n 
+0000000511 00000 n 
+0000000700 00000 n 
+0000000877 00000 n 
+0000001067 00000 n 
+0000001236 00000 n 
+0000001414 00000 n 
+0000001530 00000 n 
+0000001701 00000 n 
+0000001887 00000 n 
+0000002094 00000 n 
+0000002288 00000 n 
+0000002491 00000 n 
+0000002718 00000 n 
+0000002934 00000 n 
+0000003209 00000 n 
+0000003455 00000 n 
+0000003525 00000 n 
+0000003857 00000 n 
+0000003925 00000 n 
+0000007622 00000 n 
 trailer
-<< /Size 9 /Root 1 0 R >>
+<<
+/ID 
+[<c191bb5f49ec3f5debe8e3644b2404f8><c191bb5f49ec3f5debe8e3644b2404f8>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 21 0 R
+/Root 20 0 R
+/Size 25
+>>
 startxref
-12840
+10619
 %%EOF
