@@ -1,0 +1,159 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 6014 >>
+stream
+BT /F2 18 Tf 0.05 0.06 0.08 rg 46 752 Td (BIM DARMAWA) Tj ET
+BT /F2 9.5 Tf 0.04 0.48 0.34 rg 46 737 Td (AI & Computer Vision Engineer | Data Science Undergraduate | Founder of Vrimae) Tj ET
+BT /F1 8.5 Tf 0.22 0.24 0.28 rg 46 724 Td (Salatiga, Central Java, Indonesia \(UTC+7\) | Email: bimdarmawa@gmail.com | WhatsApp: +62 877-6485-0479) Tj ET
+BT /F1 8.5 Tf 0.22 0.24 0.28 rg 46 713 Td (GitHub: github.com/bimbim-po | LinkedIn: linkedin.com/in/bim-darmawa | Web: vrimae.com) Tj ET
+BT /F2 10.5 Tf 0.04 0.48 0.34 rg 46 697 Td (PROFILE SUMMARY) Tj ET
+0.75 w 0.06 0.58 0.41 RG 46 693 m 566 693 l S 0 0 0 RG
+BT /F1 8.8 Tf 0.12 0.14 0.17 rg 46 680 Td (Information Technology undergraduate specializing in Data Science at Universitas Kristen Satya Wacana) Tj ET
+BT /F1 8.8 Tf 0.12 0.14 0.17 rg 46 668.5 Td (\(UKSW\), Founder of Vrimae, and Remote Data Quality Control Specialist at Nexter AI. Experienced in) Tj ET
+BT /F1 8.8 Tf 0.12 0.14 0.17 rg 46 657 Td (building end-to-end computer vision and deep learning pipelines \(PyTorch, YOLOv11, OpenVINO, ONNX) Tj ET
+BT /F1 8.8 Tf 0.12 0.14 0.17 rg 46 645.5 Td (Runtime Web\), architecting Supabase/PostgreSQL backends, and validating 3D LiDAR point-cloud datasets) Tj ET
+BT /F1 8.8 Tf 0.12 0.14 0.17 rg 46 634 Td (for autonomous driving.) Tj ET
+BT /F2 10.5 Tf 0.04 0.48 0.34 rg 46 614.5 Td (EXPERIENCE & EDUCATION) Tj ET
+0.75 w 0.06 0.58 0.41 RG 46 610.5 m 566 610.5 l S 0 0 0 RG
+BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 597.5 Td (Founder & Full-Stack / AI Systems Engineer - Vrimae) Tj ET
+BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 597.5 Td (June 2026 - Present) Tj ET
+BT /F1 8.5 Tf 0.28 0.31 0.36 rg 46 585.5 Td (Salatiga, Indonesia | vrimae.com) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 574.5 Td (- Founded software house Vrimae developing an AI-integrated ERP and Point-of-Sale \(POS\) platform for) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 563.3 Td (  SMEs.) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 552.0999999999999 Td (- Architected relational PostgreSQL schemas, Role-Based Access Control \(RBAC\), and real-time sync on) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 540.8999999999999 Td (  Supabase.) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 529.6999999999998 Td (- Integrated an AI assistant into ERP/POS workflows and managed Next.js, TypeScript, Vercel, and) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 518.4999999999998 Td (  Cloudflare Pages CI/CD.) Tj ET
+BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 503.2999999999998 Td (Data Quality Control Specialist \(3D LiDAR & CV\) - Nexter AI) Tj ET
+BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 503.2999999999998 Td (November 2026 - Present) Tj ET
+BT /F1 8.5 Tf 0.28 0.31 0.36 rg 46 491.2999999999998 Td (Nextersystem.Ai | Remote \(Contractual\)) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 480.2999999999998 Td (- Executed Data Quality Control \(QC\) on Project Cuboid across 3D LiDAR point-cloud cuboids and 2D) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 469.0999999999998 Td (  bounding boxes.) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 457.8999999999998 Td (- Conducted road boundary delineation and lane topology checks across Alchera and labelit.pro) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 446.6999999999998 Td (  annotation platforms.) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 435.49999999999983 Td (- Validated multi-frame spatial and temporal consistency for autonomous driving perception datasets.) Tj ET
+BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 420.29999999999984 Td (B.IT \(Teknik Informatika\), Specialization in Data Science - UKSW) Tj ET
+BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 420.29999999999984 Td (Expected Graduation: 2030) Tj ET
+BT /F1 8.5 Tf 0.28 0.31 0.36 rg 46 408.29999999999984 Td (Universitas Kristen Satya Wacana, Salatiga, Indonesia | GPA: 3.22 / 4.00) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 397.29999999999984 Td (- Focus areas: Machine Learning, Deep Learning, Computer Vision, Data Engineering, and Relational) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 386.09999999999985 Td (  Database Systems.) Tj ET
+BT /F2 10.5 Tf 0.04 0.48 0.34 rg 46 366.89999999999986 Td (SELECTED COMPUTER VISION, AI & DATA PROJECTS) Tj ET
+0.75 w 0.06 0.58 0.41 RG 46 362.89999999999986 m 566 362.89999999999986 l S 0 0 0 RG
+BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 349.89999999999986 Td (Traditional Market Detection \(PasarVision\) - Team Lead \(4-Person Team\)) Tj ET
+BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 349.89999999999986 Td (Nov 2026 - Dec 2026) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 337.89999999999986 Td (- Led 4-person team from video capture and Roboflow curation \(328 images, 4 batches, 5 classes:) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 326.6999999999999 Td (  seller, customer, cart, scale, vegetables\) through deployment on Cloudflare Pages) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 315.4999999999999 Td (  \(traditionalmarket.pages.dev\).) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 304.2999999999999 Td (- Built YOLOv11s + ByteTrack detection/tracking pipelines exported to Intel OpenVINO \(FP16\) and ONNX) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 293.0999999999999 Td (  Runtime Web, plus OpenPyXL reporting.) Tj ET
+BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 279.8999999999999 Td (Auto-Labeling 8-Class Planet Dataset - CV Developer) Tj ET
+BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 279.8999999999999 Td (Oct 2026 - Nov 2026) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 267.8999999999999 Td (- Engineered automated 8-class planetary labeling pipeline pairing YOLO localization with a hybrid) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 256.69999999999993 Td (  DINOv2 ensemble in PyTorch.) Tj ET
+BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 243.49999999999994 Td (Microscopic Malaria Parasite Detection & Research Paper) Tj ET
+BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 243.49999999999994 Td (Mar 2026 - Jun 2026) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 231.49999999999994 Td (- Trained custom PyTorch CNN from scratch without pretrained weights \(Mar 2026\) and authored) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 220.29999999999995 Td (  ResNet-50 academic paper \(Jun 2026\).) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+8 0 obj
+<< /Length 6184 >>
+stream
+BT /F2 11 Tf 0.04 0.48 0.34 rg 46 752 Td (BIM DARMAWA - CURRICULUM VITAE \(CONTINUED\)) Tj ET
+BT /F2 10.5 Tf 0.04 0.48 0.34 rg 46 734 Td (ADDITIONAL PROJECTS) Tj ET
+0.75 w 0.06 0.58 0.41 RG 46 730 m 566 730 l S 0 0 0 RG
+BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 717 Td (Flood Impact Mapping - Semantic Segmentation) Tj ET
+BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 717 Td (May 2026) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 705 Td (- Trained UNet++ \(ResNeSt101e\) in PyTorch on Dataset_Nexus_DolananData with Albumentations and mask) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 693.8 Td (  post-processing for mIoU optimization.) Tj ET
+BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 679.5999999999999 Td (Multivariate Time-Series Forecasting Pipeline) Tj ET
+BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 679.5999999999999 Td (May 2026) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 667.5999999999999 Td (- Combined SARIMAX with Scikit-learn Stacking Ensemble over PCA, lag, rolling, and Fourier) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 656.3999999999999 Td (  seasonality features.) Tj ET
+BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 642.1999999999998 Td (Waste Recycling Detection Exploration \(WARP Dataset\)) Tj ET
+BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 642.1999999999998 Td (November 2026) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 630.1999999999998 Td (- Explored YOLO + OpenCV pipelines for CCTV and mobile inference across PET bottles, aluminum cans,) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 618.9999999999998 Td (  cardboard, and medical waste.) Tj ET
+BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 604.7999999999997 Td (B2B Digital Sales Operational Transformation \(BAC Digital 2026\)) Tj ET
+BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 604.7999999999997 Td (July 2026) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 592.7999999999997 Td (- Prepared B2B digital sales operational transformation strategy proposal for PT Lion Solusi) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 581.5999999999997 Td (  Sejahtera.) Tj ET
+BT /F2 10.5 Tf 0.04 0.48 0.34 rg 46 562.4 Td (CERTIFICATIONS) Tj ET
+0.75 w 0.06 0.58 0.41 RG 46 558.4 m 566 558.4 l S 0 0 0 RG
+BT /F2 9.2 Tf 0.06 0.07 0.09 rg 46 545.4 Td (Certificate of Completion: Agentic for Trading) Tj ET
+BT /F1 8.4 Tf 0.32 0.35 0.39 rg 412 545.4 Td (Nov 2026) Tj ET
+BT /F1 8.3 Tf 0.28 0.31 0.36 rg 46 534.9 Td (Binance) Tj ET
+BT /F2 9.2 Tf 0.06 0.07 0.09 rg 46 520.9 Td (Certificate of Completion: Claude 101) Tj ET
+BT /F1 8.4 Tf 0.32 0.35 0.39 rg 412 520.9 Td (Nov 2026) Tj ET
+BT /F1 8.3 Tf 0.28 0.31 0.36 rg 46 510.4 Td (Anthropic | Credential ID: nwygqenszxdd | Skills: Artificial Intelligence \(AI\)) Tj ET
+BT /F2 9.2 Tf 0.06 0.07 0.09 rg 46 496.4 Td (Belajar Penerapan Data Science dengan Microsoft Fabric) Tj ET
+BT /F1 8.4 Tf 0.32 0.35 0.39 rg 412 496.4 Td (Dec 2025 - Dec 2028) Tj ET
+BT /F1 8.3 Tf 0.28 0.31 0.36 rg 46 485.9 Td (Dicoding Indonesia | Credential ID: 6RPNG53K9Z2M) Tj ET
+BT /F2 9.2 Tf 0.06 0.07 0.09 rg 46 471.9 Td (Data Storytelling) Tj ET
+BT /F1 8.4 Tf 0.32 0.35 0.39 rg 412 471.9 Td (Sep 2025) Tj ET
+BT /F1 8.3 Tf 0.28 0.31 0.36 rg 46 461.4 Td (Udemy | Credential ID: UC-3571ab1d-c26d-49c8-9f5f-1ef308d308d430ac) Tj ET
+BT /F2 9.2 Tf 0.06 0.07 0.09 rg 46 447.4 Td (Data Science Mastery 2025: Excel, Python & Tableau) Tj ET
+BT /F1 8.4 Tf 0.32 0.35 0.39 rg 412 447.4 Td (Aug 2025) Tj ET
+BT /F1 8.3 Tf 0.28 0.31 0.36 rg 46 436.9 Td (Udemy | Credential ID: UC-3f19c1be-310d-4426-9960-9e4ea343201a | Tableau, Excel, Python) Tj ET
+BT /F2 9.2 Tf 0.06 0.07 0.09 rg 46 422.9 Td (Fundamentals of Deep Learning) Tj ET
+BT /F1 8.4 Tf 0.32 0.35 0.39 rg 412 422.9 Td (Jul 2025) Tj ET
+BT /F1 8.3 Tf 0.28 0.31 0.36 rg 46 412.4 Td (NVIDIA | Credential ID: 1tO0Ys3ITkGJkXM3sgBKrQ | Deep Learning, GPU Training) Tj ET
+BT /F2 10.5 Tf 0.04 0.48 0.34 rg 46 390.40 Td (LEADERSHIP & ENTREPRENEURSHIP) Tj ET
+0.75 w 0.06 0.58 0.41 RG 46 386.40 m 566 386.40 l S 0 0 0 RG
+BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 373.40 Td (Coordinator - Forum OSIS Jawa Tengah) Tj ET
+BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 373.40 Td (Student Leadership) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 361.40 Td (- Coordinated regional student leadership programs, cross-school initiatives, and organizational) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 350.20 Td (  operations across Central Java.) Tj ET
+BT /F2 9.5 Tf 0.06 0.07 0.09 rg 46 336 Td (Founder / Product R&D - Specialty Matcha Beverage Venture \(UMKM\)) Tj ET
+BT /F1 8.5 Tf 0.32 0.35 0.39 rg 412 336 Td (Entrepreneurship) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 324 Td (- Managed product R&D, HPP financial modeling, pre-order batch testing across matcha powder grades,) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 312.80 Td (  and micro-business bookkeeping.) Tj ET
+BT /F2 10.5 Tf 0.04 0.48 0.34 rg 46 293.60 Td (CORE TECHNICAL STACK) Tj ET
+0.75 w 0.06 0.58 0.41 RG 46 289.60 m 566 289.60 l S 0 0 0 RG
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 276.60 Td (- Languages: Python, SQL, TypeScript, JavaScript) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 265.40 Td (- ML & Computer Vision: PyTorch, Ultralytics YOLO \(YOLOv11n, YOLOv11s\), OpenCV, Albumentations,) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 254.20 Td (  ByteTrack, Scikit-learn, Intel OpenVINO \(FP16\), ONNX Runtime Web, UNet++, ResNet-50, SARIMAX,) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 243 Td (  DINOv2) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 231.80 Td (- Data & Analytics: Pandas, NumPy, ydata-profiling, OpenPyXL, Feature Engineering \(PCA, Lag,) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 220.60 Td (  Rolling, Fourier\), Evaluation Optimization \(mAP, mIoU, Recall\), MLOps Model Monitoring) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 209.40 Td (- Backend & Cloud: Supabase \(PostgreSQL, RBAC, Real-Time Sync\), Next.js, Git/GitHub, Vercel,) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 198.20 Td (  Cloudflare Pages, Roboflow, Google Colab, VS Code) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 187 Td (- Data Annotation & QA: 3D LiDAR Point-Cloud Cuboids, 2D Bounding Boxes, Lane Topology & Road) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 175.80 Td (  Boundary Verification \(Alchera, labelit.pro\)) Tj ET
+BT /F1 8.7 Tf 0.12 0.14 0.17 rg 52 164.60 Td (- Spoken Languages: Indonesian \(Native\), English \(Professional Working Proficiency\)) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000402 00000 n 
+0000006468 00000 n 
+0000006604 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+12840
+%%EOF

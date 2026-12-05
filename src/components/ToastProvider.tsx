@@ -66,10 +66,10 @@ export function ToastProvider({ children }: { children: React.ReactNode }) {
         {toastMessage !== null && (
           <div
             role="status"
-            className="pointer-events-auto flex items-center gap-2.5 rounded-lg border border-zinc-200 bg-white px-3.5 py-2.5 text-sm font-medium text-zinc-900 shadow-lg transition-all dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-100"
+            className="cut-card-sm pointer-events-auto flex items-center gap-2.5 border border-zinc-300 border-l-2 border-l-emerald-500 bg-white py-2.5 pl-3.5 pr-5 font-mono text-xs tracking-wide text-zinc-900 shadow-lg transition-all dark:border-emerald-500/35 dark:border-l-emerald-500 dark:bg-[#111111] dark:text-zinc-100"
           >
             <Check
-              className="h-4 w-4 shrink-0 text-[#10B981]"
+              className="h-3.5 w-3.5 shrink-0 text-emerald-500"
               aria-hidden="true"
             />
             <span>{toastMessage}</span>
