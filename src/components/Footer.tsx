@@ -12,7 +12,6 @@ import {
 import {
   CONTACT_EMAIL,
   PROFILE,
-  WHATSAPP_DISPLAY,
   WHATSAPP_URL,
 } from '@/data/portfolio';
 import { useToast } from '@/components/ToastProvider';
@@ -114,7 +113,7 @@ export function Footer() {
               void handleCopyEmail();
             }}
             aria-label={`Copy email address ${CONTACT_EMAIL}`}
-            className="skew-btn inline-flex items-center justify-center gap-2 bg-white text-zinc-950 hover:bg-zinc-100 px-5 sm:px-6 py-3 text-xs sm:text-sm font-semibold tracking-wide transition-colors focus-visible:outline-zinc-950"
+            className="skew-btn inline-flex min-w-[164px] items-center justify-center gap-2 whitespace-nowrap bg-white text-zinc-950 hover:bg-zinc-100 px-5 sm:px-6 py-3 text-xs sm:text-sm font-semibold tracking-wide transition-colors focus-visible:outline-zinc-950"
           >
             {copied ? (
               <Check
@@ -131,11 +130,12 @@ export function Footer() {
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Message on WhatsApp (${WHATSAPP_DISPLAY})`}
+            aria-label="Message on WhatsApp"
             className="skew-btn inline-flex items-center justify-center gap-2 bg-zinc-950 text-emerald-400 hover:bg-zinc-900 px-5 sm:px-6 py-3 text-xs sm:text-sm font-semibold tracking-wide transition-colors focus-visible:outline-zinc-950"
           >
             <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
-            <span>WhatsApp · {WHATSAPP_DISPLAY}</span>
+            <span>WhatsApp</span>
+            <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
           </a>
 
           <a

@@ -24,7 +24,6 @@ import {
   CONTACT_EMAIL,
   PROFILE,
   PROJECTS,
-  WHATSAPP_DISPLAY,
   WHATSAPP_URL,
 } from '@/data/portfolio';
 import { useTheme } from '@/components/ThemeProvider';
@@ -263,29 +262,6 @@ function CommandPaletteDialog({ onClose }: { onClose: () => void }) {
         },
       },
       {
-        id: 'action-copy-whatsapp',
-        title: 'Copy WhatsApp',
-        subtitle: WHATSAPP_DISPLAY,
-        category: 'Actions',
-        keywords: [
-          'whatsapp',
-          'wa',
-          'phone',
-          'copy',
-          'clipboard',
-          'contact',
-          WHATSAPP_DISPLAY,
-        ],
-        icon: <Copy className="h-4 w-4 shrink-0" aria-hidden="true" />,
-        action: () => {
-          void handleCopyText(
-            WHATSAPP_DISPLAY,
-            'WhatsApp number copied to clipboard',
-            'WhatsApp'
-          );
-        },
-      },
-      {
         id: 'action-copy-github',
         title: 'Copy GitHub URL',
         subtitle: PROFILE.links.github,
@@ -398,16 +374,9 @@ function CommandPaletteDialog({ onClose }: { onClose: () => void }) {
       {
         id: 'ext-whatsapp',
         title: 'WhatsApp',
-        subtitle: WHATSAPP_DISPLAY,
+        subtitle: 'Direct WhatsApp chat',
         category: 'External Links',
-        keywords: [
-          'whatsapp',
-          'wa',
-          'chat',
-          'phone',
-          'contact',
-          WHATSAPP_DISPLAY,
-        ],
+        keywords: ['whatsapp', 'wa', 'chat', 'contact'],
         external: true,
         icon: <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />,
         action: () => handleOpenExternal(WHATSAPP_URL),

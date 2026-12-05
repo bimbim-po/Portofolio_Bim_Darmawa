@@ -1,7 +1,6 @@
 export const CONTACT_EMAIL =
   process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'bimdarmawa@gmail.com';
 
-export const WHATSAPP_DISPLAY = '+62 877-6485-0479';
 export const WHATSAPP_URL = 'https://wa.me/6287764850479';
 
 export type ProjectCategory =
@@ -157,11 +156,6 @@ export const PROOF_STRIP: ProofItem[] = [
     kicker: 'AV Perception',
     value: '3D LiDAR QC',
     label: 'Project Cuboid @ Nexter AI',
-  },
-  {
-    kicker: 'UKSW Data Science',
-    value: '3.22 / 4.00',
-    label: 'Salatiga, ID · Open to Remote (UTC+7)',
   },
 ];
 
@@ -510,17 +504,17 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
     role: 'Bachelor of Information Technology (Teknik Informatika), Specialization in Data Science',
     organization: 'Universitas Kristen Satya Wacana (UKSW)',
     period: 'Expected Graduation: 2028',
-    location: 'Salatiga, Indonesia · GPA: 3.22 / 4.00',
+    location: 'Salatiga, Indonesia',
     type: 'Education',
     summary:
       'Information Technology undergraduate specializing in Data Science with applied focus on ML, Deep Learning, Computer Vision, Data Engineering, and Relational Database Systems.',
     highlights: [
       'Core focus areas: Machine Learning, Deep Learning, Computer Vision, Data Engineering, and Relational Database Systems.',
-      'Maintaining a 3.22 / 4.00 GPA alongside applied AI engineering, research papers, and startup execution.',
+      'Combining Data Science coursework with applied AI engineering, academic research papers, and startup execution.',
     ],
     tags: [
       'Data Science',
-      'GPA 3.22 / 4.00',
+      'UKSW',
       'Machine Learning',
       'Deep Learning',
       'Computer Vision',

@@ -123,7 +123,7 @@ export function Hero() {
 
       {/* Band 2 — Full-Width Diagonal-Striped KPI Proof Bar */}
       <div className="diagonal-stripes w-full border-y-2 border-emerald-500/80 bg-zinc-100 py-7 sm:py-9 dark:bg-[#111111]">
-        <div className="mx-auto grid max-w-6xl grid-cols-2 gap-x-4 gap-y-6 px-4 text-center sm:gap-8 sm:px-6 lg:grid-cols-4">
+        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-x-4 gap-y-6 px-4 text-center sm:grid-cols-3 sm:gap-8 sm:px-6">
           {PROOF_STRIP.map((item) => (
             <div key={item.kicker} className="flex min-w-0 flex-col items-center">
               <div className="font-mono text-[11px] font-semibold uppercase tracking-widest text-emerald-700 dark:text-emerald-400">
