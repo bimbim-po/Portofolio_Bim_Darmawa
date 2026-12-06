@@ -525,6 +525,20 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
 
 export const CREDENTIALS: CredentialItem[] = [
   {
+    id: 'deloitte-data-analytics-simulation',
+    title: 'Data Analytics Job Simulation',
+    issuer: 'Deloitte',
+    period: 'Dec 2026',
+    credentialId: '6b14e063d20019c5577f5a83',
+    skills: [
+      'Data Analysis',
+      'Data Visualization',
+      'Database Design',
+      'Microsoft Excel',
+    ],
+    imageUrl: '/certs/deloitte-data-analytics-simulation.png',
+  },
+  {
     id: 'binance-agentic-trading',
     title: 'Certificate of Completion: Agentic for Trading',
     issuer: 'Binance',
